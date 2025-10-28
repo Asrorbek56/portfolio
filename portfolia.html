@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Asrorbek — Portfolio</title>
+  <link rel="stylesheet" href="menu.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#98a0b3;
+      --accent:#6ee7b7;
+      --glass: rgba(255,255,255,0.04);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background:linear-gradient(180deg,#071020 0%, #071827 100%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+    .container{max-width:1100px;margin:32px auto;padding:24px}
+
+    /* Header / nav */
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:700;color:#05272b}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    nav a:hover{color:var(--accent)}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:28px;align-items:center;margin-bottom:36px}
+    .intro h1{font-size:clamp(24px,4vw,40px);margin:0 0 8px}
+    .intro p{color:var(--muted);margin:0 0 18px}
+    .cta{display:flex;gap:12px}
+    .btn{background:linear-gradient(90deg,var(--accent),#60a5fa);border:none;padding:10px 16px;border-radius:10px;color:#022;cursor:pointer;font-weight:700}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    .profile-card{background:var(--glass);padding:18px;border-radius:14px;backdrop-filter:blur(6px);text-align:center}
+    .avatar{width:120px;height:120px;border-radius:18px;margin:0 auto 12px;background:linear-gradient(135deg,#123,#456);display:flex;align-items:center;justify-content:center;font-size:36px}
+    .role{color:var(--muted);font-weight:600}
+
+    /* Sections */
+    section{margin-bottom:28px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px}
+
+    /* Projects grid */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .project{padding:14px;border-radius:10px;background:var(--card);min-height:120px;display:flex;flex-direction:column;justify-content:space-between}
+    .project h3{margin:0 0 6px;font-size:16px}
+    .project p{margin:0;color:var(--muted);font-size:13px}
+
+    /* Skills */
+    .skills{display:flex;gap:10px;flex-wrap:wrap}
+    .skill{padding:8px 10px;border-radius:999px;background:rgba(255,255,255,0.03);color:var(--muted);font-weight:600}
+
+    /* Contact */
+    form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px;border-radius:8px;color:inherit}
+    textarea{grid-column:1/ -1;min-height:120px}
+
+    footer{margin-top:18px;color:var(--muted);text-align:center;font-size:13px}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:repeat(2,1fr)}
+      form{grid-template-columns:1fr}
+    }
+    @media (max-width:520px){
+      .grid{grid-template-columns:1fr}
+      nav{display:none}
+      .container{padding:16px;margin:18px auto}
+    }
+  
+    /* Image section styles */
+    .hero-image{display:flex;justify-content:center;margin:22px 0}
+    .hero-image .image-wrap{max-width:420px;width:100%;border-radius:14px;overflow:hidden}
+    .hero-image img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid rgba(255,255,255,0.04)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">A</div>
+        <div>
+          <div style="font-weight:700">Asrorbek</div>
+          <div style="font-size:12px;color:var(--muted)">Front-end Developer</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="intro">
+          <h1>Salom! Men Sobirov Asrorbek — Front-end developer</h1>
+          <p>Men zamonaviy, responsiv va foydalanuvchi uchun qulay veb-interfeyslar yarataman. HTML, CSS va Python bilan tajriba — va loyihalarni vaqtida yetkazib berishga intilaman.</p>
+          <div class="cta">
+            <a href="#contact" class="btn">Muloqot</a>
+            <a href="#projects" class="btn ghost">Loyihalarim</a>
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="avatar">A</div>
+          <div style="font-weight:700">Asrorbek</div>
+          <div class="role">Front-end developer</div>
+          <div style="margin-top:10px;color:var(--muted);font-size:13px"> Uzbekistan • Xorazm,Xonqa</div>
+        </div>
+      </section>
+
+      <section class="hero-image">
+        <div class="image-wrap card">
+          <!-- Rasmingizni shu yerga yuklang yoki URL qo'ying: src="assets/your-photo.jpg" -->
+          <img src="me.jpg" alt="Rubi - Photo">
+        </div>
+      </section>
+
+      <section id="about" class="card">
+        <h2 style="margin-top:0">About me</h2>
+        <p style="color:var(--muted)">Men foydalanuvchi markazli dizayn va toza kod yozishga e'tibor beraman. Loyihalarim orasida landing page'lar, interaktiv hamkorlik asboblari va portfoliolar bor. Quyida ba'zi loyihalarim va mashg'ulotlarim keltirilgan.</p>
+      </section>
+
+      <section id="projects">
+        <h2>Loyihalar</h2>
+        <div class="grid" style="margin-top:12px">
+          <div class="project">
+            <div>
+              <h3>HTML,CSS</h3>
+              <p>Mahsulot uchun marketing online do`kon.</p>
+            </div>
+            <div style="margin-top:10px"><a href="" style="text-decoration:none;color:var(--accent);font-weight:700"><a href="KIVEL SHOP/menu.html">Ko'rish →</a> </a></div>
+          </div>
+
+          <div class="project">
+            <div>
+              <h3>HTML,CSS</h3>
+              <p>Gemerlar uchun UC service</p>
+            </div>
+            <div style="margin-top:10px"><a href="" style="text-decoration:none;color:var(--accent);font-weight:700"><a href="zefto/index.html">Ko'rish →</a></a></div>
+          </div>
+
+          <div class="project">
+            <!-- <div>
+              <h3>UI Kit</h3>
+              <p>Qayta ishlatish uchun tayyor komponentlar va dizayn tizimi.</p>
+            </div> -->
+            <div style="margin-top:10px"><a href="#" style="text-decoration:none;color:var(--accent);font-weight:700">Ko'rish →</a></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="card" style="margin-top:18px">
+        <h2>Skills</h2>
+        <div class="skills" style="margin-top:10px">
+          <span class="skill" > HTML </span>
+          <!-- <span class="skill">CSS</span>
+          <span class="skill">Responsive Design</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">Sass</span>
+          <span class="skill">Git</span> -->
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:18px">
+        <h2>Kontakt</h2>
+        <div class="card" style="margin-top:12px">
+          <form onsubmit="alert('Form yuborilmaydi - demo'); return false;">
+            <input type="text" placeholder="Isming" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Xabar" required></textarea>
+            <button type="submit" class="btn" style="grid-column:1 / -1;">Yuborish</button>
+          </form>
+        </div>
+      </section>
+
+      <footer>
+
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html> 
